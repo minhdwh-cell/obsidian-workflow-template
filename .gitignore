@@ -1,1 +1,14 @@
-node_modules/
+.DS_Store
+Assets/
+.obsidian/workspace
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/appearance.json
+*.key
+*.pem
+*.env
+*.secret
+# Avoid committing PDFs/scans by default
+**/*.pdf
+**/*.png
+**/*.jpg
